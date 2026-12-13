@@ -62,7 +62,7 @@ jobs:
         with:
           version: "1.3.0"
           compliance: strict
-          library-manager: submit
+          library-manager: update
           project-type: library
           recursive: false
       - uses: arduino/setup-arduino-cli@81d310742121c928ea9c8bbd407b4217b432ae02

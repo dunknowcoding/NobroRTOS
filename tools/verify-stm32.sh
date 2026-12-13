@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Install STMicroelectronics:stm32@3.1.0 from the STM32duino Boards Manager index first.
-# Usage: bash extras/verify-stm32.sh [additional arduino-cli compile options]
+# Usage: bash tools/verify-stm32.sh [additional arduino-cli compile options]
 set -eu
 root="$(cd "$(dirname "$0")/.." && pwd)"
 for target in GenF1:pnum=BLUEPILL_F103C8 Nucleo_64:pnum=NUCLEO_F103RB \

@@ -222,6 +222,6 @@ Review [LICENSE](LICENSE) for the controlling terms.
 Install **NobroRTOSCore** for `NobroRTOSCore.h` and actual task dispatch.
 The separate [NobroRTOS](https://github.com/dunknowcoding/NobroRTOS-Arduino)
 package provides application declarations and admission reporting.
-Run `bash extras/verify-stm32.sh` with STM32duino 3.1.0 for the standalone
+Run `bash tools/verify-stm32.sh` with STM32duino 3.1.0 for the standalone
 BlinkCore test. Verify LED cadence and worst-case jitter on hardware
 before using the measured task budget in an application.
